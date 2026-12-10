@@ -3,6 +3,8 @@ CROWN OF CLOUDY MOUNTAIN
 Instructions and game details
 =====================================================================
 
+THE STORY IN ONE LINE
+---------------------
 Delve the mountains to gather the axe, boat, and key. Cross the land
 to the Cloudy Mountain and find the lost Crown.
 BEWARE the dragons.
@@ -14,7 +16,7 @@ in a desktop browser with a keyboard.
 ---------------------------------------------------------------------
 1. STARTING A GAME
 ---------------------------------------------------------------------
-On the start page, tap a difficulty.
+On the start page, tap a difficulty EASY, MEDIUM, or HARD.
 
 On a keyboard you can press 1, 2 or 3 instead. Space, Enter or the
 Shoot button starts with the highlighted difficulty.
@@ -41,9 +43,19 @@ PHONE
   Restart    The "Restart" button next to the speaker ends the
              current game and returns to the start page.
 
-KEYBOARD
-  Arrow keys or WASD   Move or turn
-  Space                Fire an arrow
+KEYBOARD AND MOUSE (desktop)
+  In the map:      Arrow keys or WASD move the hunter.
+  In a mountain:
+    W or Up arrow      Walk forward
+    S or Down arrow    Walk backward
+    A                  Strafe left (sidestep without turning)
+    D                  Strafe right
+    Left/Right arrows  Turn left or right
+    Mouse              Move the mouse to turn left and right
+    Left mouse button  Shoot (hold it to keep firing)
+    Space              Shoot
+  The first click inside a mountain captures the mouse so it can
+  turn freely. Press Esc once to release it.
   Esc                  Restart: end the game, back to the start page
 
 ON THE MAP
@@ -54,6 +66,7 @@ ON THE MAP
   can only enter a mountain by pushing straight toward it.
 
 INSIDE A MOUNTAIN (first-person view)
+  Phone joystick:
   Push up     Walk forward
   Push down   Walk backward
   Push left   Turn left
@@ -71,7 +84,7 @@ Every game has a new, randomly made map, 16 squares wide and 9 tall.
 Your hunter (a walking archer in a green hat) starts at the HOUSE on
 the far left. The CLOUDY MOUNTAIN, a tall dark grey mountain with
 clouds drifting around its top and a cave mouth at its base, is on
-the far right.
+the far right. The map can always be finished.
 
 The bar across the top of the map shows your arrow count and your
 axe, boat and key. Items you do not have yet are dimmed.
@@ -102,9 +115,7 @@ MOUNTAINS ON THE MAP
   climb"), so walk around it.
 
   Each enterable mountain holds one prize: an axe, a boat or a key.
-  There are about ten on a typical map. Keys are only found in
-  mountains in the five columns just before the wall, and every map
-  has at least one key mountain. Once you finish a mountain it gets
+  There are about ten on a typical map. Once you finish a mountain it gets
   a red "Open" banner and you can walk through it like plain ground.
 
 
@@ -128,12 +139,12 @@ ORDINARY MOUNTAINS (2 chambers)
   The first chamber ends in the stairs. The last chamber has no
   stairs: your prize lies in a random corner. Take the prize and you
   go back to the map with all your hearts restored (and 100 points).
-  About 4 in every 10 ordinary mountains also hold a DRAGON.
-  Nothing on the map warns you.
+  About 4 in every 10 ordinary mountains also hold a DRAGON. Nothing
+  on the map warns you.
 
 THE CLOUDY MOUNTAIN (3 chambers)
   Each chamber is larger than a normal chamber. In the third chamber
-  a DRAGON sleeps on top of the crown. Take the crown and you win.
+  a DRAGON guards the crown. Take the crown and you win.
 
 
 ---------------------------------------------------------------------
@@ -141,40 +152,33 @@ THE CLOUDY MOUNTAIN (3 chambers)
 ---------------------------------------------------------------------
 Touching a creature hurts you. After any hit you are protected for
 1.5 seconds. Speeds are in squares per second (you walk at 4) and
-are for Easy.
+are for Easy. All creatures move 10% faster on Medium and 20% faster
+on Hard.
 
 BAT         Furry, with ragged wings, red eyes and fangs.
             1 arrow. Costs half a heart. Worth 10 points.
             Flies fast (1.8) and erratically. Its sound plays
-            when it is within 5 squares.
+            when it is near.
 SPIDER      Black and banded, with red eyes and venom-dripping fangs.
             2 arrows. Costs half a heart. Worth 30 points.
-            Slow (0.8), but chases you from 5 squares away.
+            Slow (0.8), but chases you.
 BLOB        A floating red-pink blob with a big bloodshot eye.
             CANNOT BE KILLED: arrows only make it flash white.
             Costs a full heart. Worth nothing.
-            Very slow (0.5); drifts toward you from 7 squares away.
+            Very slow (0.5); drifts toward you.
 RODENT      A rabid brown rat.
             1 arrow. Worth 10 points. It does not hurt your hearts:
-            it STEALS ONE ARROW, then runs away for 3 seconds before
-            coming back. Fast (1.8) and chases from 6 squares away.
-            Its sound plays when it is within 3 squares.
+            it STEALS ONE ARROW, then runs away before coming back.
+            Fast (1.8). Its sound plays when it is near.
 KING COBRA  A hooded cobra with glowing eyes and dripping fangs, about
-            the size of a spider. Found in the last chamber of an
-            ordinary mountain, coiled on the prize, and in the
-            second chamber of the Cloudy Mountain.
+            the size of a spider. 
             2 arrows. Costs half a heart. Worth 20 points.
-            Its sound plays when you are within 15 squares. It wakes
-            when you come within 10 (or when it is hit) and then
-            slithers toward you for good, at 1.6 squares a second.
+            Its sound plays when near. It slithers toward you at
+            1.6 squares a second.
 DRAGON      Large and dark red, with wings and horns.
             3 arrows. Costs a full heart. Worth 100 points.
-            Sleeps until you come within 8 squares (or an arrow hits
-            it), then follows you for the rest of the chamber at 2
-            squares a second, half your speed. It is NOT solid: you
-            can walk through it, but touching it hurts. Once awake it
-            spits a fireball about every 2 seconds while you are
-            within 6 squares. Its sound plays within 15 squares.
+            Moves at 2 squares a second, half your speed. It spits a
+            fireball about every 2 seconds. Its sound plays when near.
 FIREBALL    Moves 2.4 squares a second in a straight line toward
             where you were standing. Costs a full heart. It vanishes
             when it hits a wall, and you can dodge it by moving aside.
@@ -210,12 +214,15 @@ ARROWS
   not use up any arrows. You can swing about twice a second.
 
 ARROW BUNDLE   A bundle of arrows on the floor. +4 arrows.
-  Difficulty changes the number of bundles placed per chamber and how
-  often a monster killed drops one.
+  Placed by difficulty:   Easy 3 per chamber, Medium 2, Hard 1.
+  Dropped by monsters:    every monster you kill may drop one. The
+                          chance is 20% on Easy, 30% on Medium and
+                          50% on Hard.
 
 HEALTH POTION  A red flask with a white cross. Restores ALL your lost
   hearts when you walk over it. If your hearts are full you walk past
   it and it waits for you.
+  Easy 3 per chamber, Medium 2, Hard 1.
 
 PRIZES AND THE CROWN
   The axe, boat and key lie at the end of ordinary mountains. The
@@ -225,7 +232,20 @@ FINISHING A MOUNTAIN restores all your hearts.
 
 
 ---------------------------------------------------------------------
-7. SCORE, TIME AND THE END SCREENS
+7. DIFFICULTY AT A GLANCE
+---------------------------------------------------------------------
+                          Easy      Medium    Hard
+  Monsters                normal    +20%      +40%
+  Creature speed          normal    +10%      +20%
+  Arrow bundles/chamber   3         2         1
+  Health potions/chamber  3         2         1
+  Monster arrow drops     20%       30%       50%
+
+Everything else is the same on all three.
+
+
+---------------------------------------------------------------------
+8. SCORE, TIME AND THE END SCREENS
 ---------------------------------------------------------------------
 POINTS
   Defeat a bat                           10
@@ -260,7 +280,7 @@ BOTH END SCREENS SHOW
 
 
 ---------------------------------------------------------------------
-8. SOUND
+9. SOUND
 ---------------------------------------------------------------------
 Phones and browsers only allow sound after you touch the screen. The
 speaker button at the top right of the screen mutes everything and
@@ -268,20 +288,18 @@ unmutes it again.
 
 
 ---------------------------------------------------------------------
-9. TIPS
+10. TIPS
 ---------------------------------------------------------------------
 - Do not waste arrows on blobs. Walk around them.
 - Shoot rodents on sight. Each one that reaches you costs an arrow.
-- The cobra and the dragon never give up once they wake. Hit them
-  early, or run for the prize and take the damage.
+- The cobra and the dragon never give up. Hit them early, or run for
+  the prize and take the damage.
 - Fireballs are slower than you. Keep moving sideways to dodge them.
-- Pick up every arrow bundle you pass. On Hard the only new arrows
-  come from monsters you kill, so every shot counts.
+- Pick up every arrow bundle you pass. On Hard there is only one per
+  chamber, so every shot counts.
 - Save a health potion for when your hearts are low. You also get all
   your hearts back for free whenever you finish a mountain.
 - Blocked and finished mountains look alike apart from the red
   "Open" banner, so look for the gold glow as you walk.
-- Do not forget the key. It is in one of the mountains just before
-  the stone wall.
 
 Good luck, hunter!
